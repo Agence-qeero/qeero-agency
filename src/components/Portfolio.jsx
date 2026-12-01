@@ -24,6 +24,7 @@ const allImages = [
   { src: '/asset_14.jpeg',      label: 'Affiche Immobilière — La Maison',              cat: '2D' },
   { src: '/asset_15.jpeg',      label: 'Rendu 3D — Tropical Padel',                    cat: '3D' },
   { src: '/asset_16.jpeg',      label: 'Plaquette Immobilière — Luxe Dordogne',        cat: '2D' },
+  { src: '/asset_17.jpeg',      label: 'Affiche Immobilière — Laforêt Dordogne',       cat: '2D' },
 ];
 
 const getCategories = (t) => [
